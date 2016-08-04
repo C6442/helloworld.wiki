@@ -1,2 +1,2 @@
 Welcome to the helloworld wiki!
-看《代码大全》，做学习笔记。 MediaWiki。
+看《代码大全》第一部分和第三部分，做学习笔记。 MediaWiki。
